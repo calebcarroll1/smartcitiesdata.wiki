@@ -7,21 +7,23 @@ We are currently creating the data fabric for this initiative, a flexible soluti
 
 The goal of this connected data platform is to accelerate the generation of key insights and the creation of new value for citizens, city, and corporations.  Our approach included a collaborative and technical discovery process to ensure a distributed microservices architecture and data visualization built with agnostic and open source objectives. 
 
-# Program Examples
-[Data Site](https://www.smartcolumbusos.com/)
+# Live Program Examples
+[Data Site](https://www.smartcolumbusos.com/) - Columbus instance of Urban OS
 
-[Documentation and Playbooks](https://smart.columbus.gov/)
+[Analysis and Visualization Example](https://www.smartcolumbusos.com/data-stories/how-have-traffic-counts-and-parking-transactions-changed-during-the-2nd-quarter-of-2020)
 
-[Article about Smart Columbus](https://www.dispatch.com/story/business/2021/06/15/smart-city-supporters-say-work-has-put-columbus-ahead-its-peers/7693068002/)
+[Documentation and Playbooks](https://smart.columbus.gov/) - Smart Columbus Website
 
 # Reference Materials
-[Data Management Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-08/SCC-E-DataManagementPlan-Update-v1.pdf)
-
-[Data Privacy Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-09/SCC-D-DataPrivacyPlan-AnnualUpdate-V2_0.pdf)
-
 [Smart Columbus Program Final Report](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
 
 [Smart Columbus Program Executive Summary](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
+
+[Article about Smart Columbus](https://www.dispatch.com/story/business/2021/06/15/smart-city-supporters-say-work-has-put-columbus-ahead-its-peers/7693068002/)
+
+[Data Management Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-08/SCC-E-DataManagementPlan-Update-v1.pdf)
+
+[Data Privacy Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-09/SCC-D-DataPrivacyPlan-AnnualUpdate-V2_0.pdf)
 
 
 # Accenture Use Cases
