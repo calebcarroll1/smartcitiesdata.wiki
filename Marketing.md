@@ -4,20 +4,28 @@
 
 # Program Examples
 [Data Site](https://www.smartcolumbusos.com/)
+
 [Documentation and Playbooks](https://smart.columbus.gov/)
+
 [Article about Smart Columbus](https://www.dispatch.com/story/business/2021/06/15/smart-city-supporters-say-work-has-put-columbus-ahead-its-peers/7693068002/)
 
 # Key details
 [Data Management Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-08/SCC-E-DataManagementPlan-Update-v1.pdf)
+
 [Data Privacy Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-09/SCC-D-DataPrivacyPlan-AnnualUpdate-V2_0.pdf)
 
 # Govt Reports
 [USDOT Program Exec Overview](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
+
 [Final Report](https://d2rfd3nxvhnf29.cloudfront.net/2021-06/SCC-J-Program-Final%20Report-Final-V2_0.pdf)
+
 [Final Report Exec Summary](https://d2rfd3nxvhnf29.cloudfront.net/2021-06/20210615-smart-columbus-program-summary-FINAL_0.pdf)
+
 [USDOT Smart City Challenge Executive Summary](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
 
+
 # Real-world use cases and outcomes
+
 ## Smart Columbus Operating System
 The Operating System is a platform designed for big data, analytics and complex data exchange. It collects, manages and produces over 2,000 datasets, integrating streaming data like connected vehicle environment static data like services at food pantries. The Operating System provides multiuser access to aggregate, fuse and consume data to leverage for applications and insights. 
 
@@ -31,6 +39,7 @@ The Operating System is a platform designed for big data, analytics and complex 
 * Downtown parking in enhanced through combining and applying machine learning to real-time data from meters and sensors supporting the predictive model to show parking availability through the ParkMobile smartphone application
 * Division of Infrastructure Management uses Employee Allocation Dashboard to replace a highly manual process to collate and distribute reporting on tasks and man-hours used across multiple outposts
 
+
 ## Pivot – Multi Modal Trip Assistance 
 Created a website and smartphone app called Pivot, which allows travelers to request and view multiple-trip itineraries and reserve transportation options such as ride-hailing services and bike- and scooter-sharing.
 
@@ -43,6 +52,7 @@ Created a website and smartphone app called Pivot, which allows travelers to req
 * Pivot users reported easier transfers between modes than those who did not use Pivot 
 * Users had easier access to health care and entertainment than those who did not use Pivot 
 * Pivot users were more satisfied with their transportation options, travel time and flexibility
+
 
 ## Connected Vehicle Environment (CVE)
 The CVE project deployed secure, high-speed, wireless, communication technology and accompanying software, both at intersections and in vehicles, to exchange critical situational data between the vehicles (V2V) and between the vehicles and connected infrastructure (V2I).
