@@ -14,22 +14,17 @@ The goal of this connected data platform is to accelerate the generation of key 
 
 [Article about Smart Columbus](https://www.dispatch.com/story/business/2021/06/15/smart-city-supporters-say-work-has-put-columbus-ahead-its-peers/7693068002/)
 
-# Key details
+# Reference Materials
 [Data Management Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-08/SCC-E-DataManagementPlan-Update-v1.pdf)
 
 [Data Privacy Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-09/SCC-D-DataPrivacyPlan-AnnualUpdate-V2_0.pdf)
 
-# Govt Reports
-[USDOT Program Exec Overview](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
+[Smart Columbus Program Final Report](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
 
-[Final Report](https://d2rfd3nxvhnf29.cloudfront.net/2021-06/SCC-J-Program-Final%20Report-Final-V2_0.pdf)
-
-[Final Report Exec Summary](https://d2rfd3nxvhnf29.cloudfront.net/2021-06/20210615-smart-columbus-program-summary-FINAL_0.pdf)
-
-[USDOT Smart City Challenge Executive Summary](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
+[Smart Columbus Program Executive Summary](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
 
 
-# Real-world use cases and outcomes
+# Accenture Use Cases
 
 ## Smart Columbus Operating System
 The Operating System is a platform designed for big data, analytics and complex data exchange. It collects, manages and produces over 2,000 datasets, integrating streaming data like connected vehicle environment static data like services at food pantries. The Operating System provides multiuser access to aggregate, fuse and consume data to leverage for applications and insights. 
