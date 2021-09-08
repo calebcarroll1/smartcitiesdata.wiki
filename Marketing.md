@@ -25,6 +25,9 @@ Because UrbanOS was created with public funding, the platform is open source and
 [Analysis and Visualization Example](https://www.smartcolumbusos.com/data-stories/how-have-traffic-counts-and-parking-transactions-changed-during-the-2nd-quarter-of-2020)
 
 [Documentation and Playbooks](https://smart.columbus.gov/) - Smart Columbus Website
+    * Parking
+    * Connected Vehicle
+    * Operating System
 
 # Reference Materials
 [Smart Columbus Program Final Report](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
@@ -32,10 +35,15 @@ Because UrbanOS was created with public funding, the platform is open source and
 [Smart Columbus Program Executive Summary](https://d2rfd3nxvhnf29.cloudfront.net/inline-files/Smart%20City%20Challenge-%20USDOT%20Executive%20Summary.pdf)
 
 [Article about Smart Columbus](https://www.dispatch.com/story/business/2021/06/15/smart-city-supporters-say-work-has-put-columbus-ahead-its-peers/7693068002/)
+[Columbus as the 2nd smartest city](link to article)
 
 [Data Management Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-08/SCC-E-DataManagementPlan-Update-v1.pdf)
 
 [Data Privacy Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-09/SCC-D-DataPrivacyPlan-AnnualUpdate-V2_0.pdf)
+
+[OSU Smart Columbus Data Management Plan Article](link to article)
+
+[UrbanOS Roadmap](link to wiki)
 
 
 # UrbanOS Use Cases
