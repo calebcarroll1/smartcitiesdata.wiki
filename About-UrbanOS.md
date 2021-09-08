@@ -42,7 +42,7 @@ Because UrbanOS was created with public funding, the platform is open source and
 
 [Backers say Smart City Challenge has put Columbus ahead of its peers](https://www.dispatch.com/story/business/2021/06/15/smart-city-supporters-say-work-has-put-columbus-ahead-its-peers/7693068002/)
 
-[Columbus as the 11th smartest city in the world](https://www.prnewswire.com/news-releases/eden-strategy-institute-announces-the-top-50-smart-city-governments-in-2021-301257271.html)
+[Columbus as the 11th smartest city in the world, 2nd in U.S.](https://www.prnewswire.com/news-releases/eden-strategy-institute-announces-the-top-50-smart-city-governments-in-2021-301257271.html)
 
 [OSU Smart Columbus Data Management Plan Article](link to article)
 
