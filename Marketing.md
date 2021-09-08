@@ -1,4 +1,5 @@
-* History
+Table of Contents
+* History of UrbanOS
 * Accenture Use Cases
 * Live program links
 * Further Reading and References
