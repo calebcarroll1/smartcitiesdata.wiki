@@ -1,8 +1,12 @@
-Table of Contents
+# Table of Contents
 * [History of UrbanOS](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#history-of-urbanos)
 * [Live program links](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#live-program-examples)
 * [Further Reading and References](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#reference-materials)
 * [Accenture Use Cases](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#accenture-use-cases)
+    * [Smart Columbus Operating System](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#smart-columbus-operating-system)
+    * [Pivot – Multi Modal Trip Assistance](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#pivot--multi-modal-trip-assistance)
+    * [Connected Vehicle Environment (CVE)](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#connected-vehicle-environment-cve)
+
 
 
 # History of UrbanOS
@@ -16,7 +20,7 @@ Because UrbanOS was created with public funding, the platform is open source and
 
 
 # Live Program Examples
-[Data Site](https://www.smartcolumbusos.com/) - Columbus instance of Urban OS
+[Open Data Site](https://www.smartcolumbusos.com/) - City of Columbus instance of UrbanOS
 
 [Analysis and Visualization Example](https://www.smartcolumbusos.com/data-stories/how-have-traffic-counts-and-parking-transactions-changed-during-the-2nd-quarter-of-2020)
 
@@ -34,7 +38,7 @@ Because UrbanOS was created with public funding, the platform is open source and
 [Data Privacy Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-09/SCC-D-DataPrivacyPlan-AnnualUpdate-V2_0.pdf)
 
 
-# Accenture Use Cases
+# UrbanOS Use Cases
 
 ## Smart Columbus Operating System
 The Operating System is a platform designed for big data, analytics and complex data exchange. It collects, manages and produces over 2,000 datasets, integrating streaming data like connected vehicle environment static data like services at food pantries. The Operating System provides multiuser access to aggregate, fuse and consume data to leverage for applications and insights. 
