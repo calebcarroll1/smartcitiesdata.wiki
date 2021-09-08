@@ -51,7 +51,7 @@ Because UrbanOS was created with public funding, the platform is open source and
 # UrbanOS Use Cases
 
 ## Smart Columbus Operating System
-The Operating System is a platform designed for big data, analytics and complex data exchange. It collects, manages and produces over 2,000 datasets, integrating streaming data like connected vehicle environment and static data like services at food pantries. The Operating System provides multiuser access to aggregate, fuse and consume data to leverage for applications and insights. 
+The Operating System is a platform designed for big data, analytics and complex data exchange. It collects, manages and shares over 2,000 open datasets, integrating streaming data like connected vehicle environment and static data like services at food pantries. The Operating System provides multiuser access to aggregate, fuse and consume data to leverage for applications and insights. 
 
 ### Highlights
 * Includes a self-ingestion and a data curator user interfaces to ensure data quality with clear metadata to support use
