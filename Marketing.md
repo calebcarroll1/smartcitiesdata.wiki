@@ -38,7 +38,7 @@ Because UrbanOS was created with public funding, the platform is open source and
 
 [Data Privacy Plan](https://d2rfd3nxvhnf29.cloudfront.net/2020-09/SCC-D-DataPrivacyPlan-AnnualUpdate-V2_0.pdf)
 
-[UrbanOS Roadmap](link to wiki)
+[UrbanOS Roadmap](https://github.com/Datastillery/smartcitiesdata/wiki/Roadmap)
 
 # Articles
 [How Columbus became such a smart "smart city"](https://www.smartbrief.com/original/2021/07/how-columbus-ohio-became-such-smart-%E2%80%9Csmart-city%E2%80%9D)
