@@ -1,11 +1,11 @@
 Table of Contents
-* History of UrbanOS
-* Accenture Use Cases
-* Live program links
-* Further Reading and References
+* [History of UrbanOS](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#history-of-urbanos)
+* [Live program links](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#live-program-examples)
+* [Further Reading and References](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#reference-materials)
+* [Accenture Use Cases](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#accenture-use-cases)
 
 # History of UrbanOS
-In early 2018, we were selected by Columbus, Ohio to build its smart city operating system—a component described by the client as the “heartbeat” of the entire smart city effort. 
+In early 2018, Accenture was selected by Columbus, Ohio to build its smart city operating system—a component described by the client as the “heartbeat” of the entire smart city effort. 
 
 
 We are currently creating the data fabric for this initiative, a flexible solution for collecting data from organizations, connected devices and transit systems and making it available for data scientists and citizen engagement. 
