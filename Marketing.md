@@ -4,9 +4,6 @@
 * [Further Reading and References](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#reference-materials)
 * [Accenture Use Cases](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#accenture-use-cases)
     * [Smart Columbus Operating System](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#smart-columbus-operating-system)
-    * [Pivot – Multi Modal Trip Assistance](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#pivot--multi-modal-trip-assistance)
-    * [Connected Vehicle Environment (CVE)](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#connected-vehicle-environment-cve)
-
 
 
 # History of UrbanOS
