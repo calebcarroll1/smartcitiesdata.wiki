@@ -22,7 +22,7 @@ Because UrbanOS was created with public funding, the platform is open source and
 [Analysis and Visualization Example](https://www.smartcolumbusos.com/data-stories/how-have-traffic-counts-and-parking-transactions-changed-during-the-2nd-quarter-of-2020)
 
 [Documentation and Playbooks](https://smart.columbus.gov/) - Smart Columbus Website
-    * Parking
+    * [Parking](https://smart.columbus.gov/node/604)
     * Connected Vehicle
     * Operating System
 
