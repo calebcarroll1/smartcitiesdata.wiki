@@ -4,14 +4,15 @@ Table of Contents
 * [Further Reading and References](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#reference-materials)
 * [Accenture Use Cases](https://github.com/calebcarroll1/smartcitiesdata/wiki/Marketing#accenture-use-cases)
 
+
 # History of UrbanOS
-In early 2018, Accenture was selected by Columbus, Ohio to build its smart city operating system—a component described by the client as the “heartbeat” of the entire smart city effort. 
+In early 2018, Accenture was selected by Columbus, Ohio to build its smart city operating system—a component described by the client as the “heartbeat” of the entire smart city effort. This effort was jointly funded through the USDOT Smart City Challenge, a grant aimed at accelerating the development of smart city technology.
 
 
-We are currently creating the data fabric for this initiative, a flexible solution for collecting data from organizations, connected devices and transit systems and making it available for data scientists and citizen engagement. 
+We created UrbanOS as a flexible system to integrate and collect data from multiple sources. The data is securely stored and managed in the platform, and made available for analysis and sharing. The goal of this connected data platform is to accelerate the generation of key insights and the creation of new value for citizens, city, and corporations.
 
 
-The goal of this connected data platform is to accelerate the generation of key insights and the creation of new value for citizens, city, and corporations.  Our approach included a collaborative and technical discovery process to ensure a distributed microservices architecture and data visualization built with agnostic and open source objectives. 
+Because UrbanOS was created with public funding, the platform is open source and available for use by anyone with no license fees. Accenture maintains the core UrbanOS platform and offers paid services to help cities and regions implement and maintain the platform.
 
 
 # Live Program Examples
